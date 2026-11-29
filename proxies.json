@@ -1,20 +1,6 @@
 [
  {
-  "server": "51.250.36.210",
-  "port": 443,
-  "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-  "country": "FR",
-  "provider": "Yandex"
- },
- {
-  "server": "81.26.181.216",
-  "port": 443,
-  "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-  "country": "FR",
-  "provider": "Yandex"
- },
- {
-  "server": "81.26.184.67",
+  "server": "51.250.35.45",
   "port": 443,
   "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
   "country": "FR",
@@ -35,14 +21,14 @@
   "provider": "VK"
  },
  {
-  "server": "84.201.169.88",
+  "server": "153.51.162.74",
   "port": 443,
   "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
   "country": "FR",
   "provider": "Yandex"
  },
  {
-  "server": "217.198.171.193",
+  "server": "217.198.171.20",
   "port": 443,
   "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
   "country": "FR",
@@ -50,18 +36,6 @@
  },
  {
   "server": "atlas-web.proxy.wales",
-  "secret": "b48c9e46dec5f88ba5ea890149d45ff6",
-  "country": "US",
-  "via": "https"
- },
- {
-  "server": "dekart-web.proxy.wales",
-  "secret": "b48c9e46dec5f88ba5ea890149d45ff6",
-  "country": "US",
-  "via": "https"
- },
- {
-  "server": "mtx-web.proxy.wales",
   "secret": "b48c9e46dec5f88ba5ea890149d45ff6",
   "country": "US",
   "via": "https"
