@@ -1,4 +1,2 @@
 tg://proxy?server=83.166.253.177&port=9443&secret=dddeffa09f0eff631c2f683ce75ffae649
 tg://proxy?server=83.166.254.251&port=443&secret=dd9e1dde0de02a2e7c22d10e2fff841013
-tg://proxy?server=89.169.141.225&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
-tg://webproxy?server=web.es.nvrsk-not-news.ru&secret=9f28808baf85ae93956b1dd3eb9ee0d0
