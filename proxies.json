@@ -1,16 +1,1 @@
-[
- {
-  "server": "83.166.253.177",
-  "port": 9443,
-  "secret": "dddeffa09f0eff631c2f683ce75ffae649",
-  "country": "PL",
-  "provider": "VK"
- },
- {
-  "server": "83.166.254.251",
-  "port": 443,
-  "secret": "dd9e1dde0de02a2e7c22d10e2fff841013",
-  "country": "AM",
-  "provider": "VK"
- }
-]
+[]
